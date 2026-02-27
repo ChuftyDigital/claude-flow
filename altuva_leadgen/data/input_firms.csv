@@ -1,0 +1,11 @@
+firm_name,firm_normalized,target_type,ticker,exchange,edgar_cik,firm_domain,region
+KKR,KKR & Co. Inc.,structured_credit,,,,"kkr.com",US
+"Sumitomo Mitusi Banking Corp","Sumitomo Mitsui Banking Corporation",structured_credit,,,,"smbc.co.jp",US
+Marathon Asset Management,Marathon Asset Management LP,structured_credit,,,,"marathonfund.com",US
+TCW Group,TCW Group Inc.,structured_credit,,,,"tcw.com",US
+400 Capital Management,400 Capital Management LLC,structured_credit,,,,"400capital.com",US
+"Aclarion, Inc.","Aclarion, Inc.",board_exec,ACON,NASDAQCM,0001410172,"aclarion.com",US
+Galmed Pharmaceuticals Ltd,Galmed Pharmaceuticals Ltd.,board_exec,GLMD,NASDAQCM,0001578453,"galmedpharma.com",IL
+New Century Group Hong Kong Limited,New Century Group Hong Kong Limited,board_exec,234,SEHK,,"newcenturygroup.com.hk",HK
+Capital Estate Limited,Capital Estate Limited,board_exec,193,SEHK,,"capitalestatelimited.com",HK
+Heng Sheng Holding Group Limited,Heng Sheng Holding Group Limited,board_exec,A900270,KOSDAQ,,,KR

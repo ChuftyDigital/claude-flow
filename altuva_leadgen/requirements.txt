@@ -1,0 +1,18 @@
+# Core
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.1.0
+pdfplumber>=0.10.0
+PyMuPDF>=1.23.0
+rapidfuzz>=3.5.0
+dnspython>=2.4.0
+
+# Data processing
+pandas>=2.1.0
+
+# Optional (for async)
+aiohttp>=3.9.0
+
+# Dev/Test
+pytest>=7.4.0
+pytest-cov>=4.1.0
